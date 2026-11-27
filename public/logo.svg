@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171E28" />
+      <stop offset="100%" stop-color="#0B0E13" />
+    </linearGradient>
+    <linearGradient id="mintGrad" x1="16" y1="14" x2="42" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5EEAD4" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="18" y1="32" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCD34D" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Precision Badge -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bgGrad)" stroke="#263140" stroke-width="2" />
+
+  <!-- Vertical Spine (Forms the stem of 'B' & warehouse rack pillar) -->
+  <rect x="15" y="14" width="6" height="36" rx="3" fill="#E2E8F0" />
+
+  <!-- Top Crate / Upper Loop (Newer Batch - Mint) -->
+  <path
+    d="M24 15.5C24 14.6716 24.6716 14 25.5 14H37.5C42.1944 14 46 17.8056 46 22.5C46 27.1944 42.1944 31 37.5 31H25.5C24.6716 31 24 30.3284 24 29.5V15.5Z"
+    fill="url(#mintGrad)"
+  />
+  <!-- Inner Crate Cutout Detail -->
+  <rect x="29" y="19.5" width="9" height="6" rx="2" fill="#0D131A" fill-opacity="0.72" />
+
+  <!-- Bottom Crate / Lower Loop Sliding Out (FIFO Priority - Amber) -->
+  <path
+    d="M24 34.5C24 33.6716 24.6716 33 25.5 33H40.5C45.7467 33 50 37.2533 50 42.5C50 46.6421 46.6421 50 42.5 50H25.5C24.6716 50 24 49.3284 24 48.5V34.5Z"
+    fill="url(#amberGrad)"
+  />
+  <!-- FIFO Outbound Chevron inside Bottom Crate -->
+  <path
+    d="M32 38.5L36.5 41.5L32 44.5M38 41.5H29.5"
+    stroke="#0B0E13"
+    stroke-width="2.4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- AI Spark Accent -->
+  <path
+    d="M50 11L51.35 14.65L55 16L51.35 17.35L50 21L48.65 17.35L45 16L48.65 14.65L50 11Z"
+    fill="#5EEAD4"
+  />
+</svg>
