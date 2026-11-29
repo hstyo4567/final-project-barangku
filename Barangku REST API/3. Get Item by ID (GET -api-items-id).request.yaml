@@ -1,0 +1,10 @@
+$kind: http-request
+name: 3. Get Item by ID (GET /api/items/:id)
+description: Mengambil detail 1 barang berdasarkan ID. Mengembalikan 200 jika ditemukan atau 404 jika tidak ada.
+url: "{{baseUrl}}/api/items/:id"
+method: GET
+pathVariables:
+  - key: id
+    value: "{{itemId}}"
+    description: ObjectId barang di MongoDB
+order: 3000

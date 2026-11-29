@@ -1,0 +1,18 @@
+$kind: http-request
+name: 1. Create Item (POST /api/items)
+description: Menambahkan batch barang baru ke inventaris. Mengembalikan status 201 Created.
+url: "{{baseUrl}}/api/items"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "Beras Premium",
+      "category": "Sembako",
+      "quantity": 10,
+      "unit": "kg",
+      "entryDate": "2026-11-01T08:00:00.000Z"
+    }
+order: 1000

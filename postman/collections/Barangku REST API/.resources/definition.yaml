@@ -1,0 +1,5 @@
+$kind: collection
+description: Koleksi lengkap endpoint REST API Backend Barangku (CRUD, FIFO Stock Out, dan AI Insight).
+variables:
+  baseUrl: http://localhost:5000
+  itemId: "674700000000000000000001"

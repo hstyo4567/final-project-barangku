@@ -1,0 +1,13 @@
+$kind: http-request
+name: 2. Get All Items (GET /api/items)
+description: Mengambil semua data barang. Mendukung filter query parameter ?category= dan pengurutan ?sort=fifo.
+url: "{{baseUrl}}/api/items?category=Sembako&sort=fifo"
+method: GET
+queryParams:
+  - key: category
+    value: Sembako
+    description: Filter barang berdasarkan kategori (opsional)
+  - key: sort
+    value: fifo
+    description: Urutkan entryDate dari yang paling lama/ascending (opsional)
+order: 2000

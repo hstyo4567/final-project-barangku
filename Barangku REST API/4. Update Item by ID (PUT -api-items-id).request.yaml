@@ -1,0 +1,21 @@
+$kind: http-request
+name: 4. Update Item by ID (PUT /api/items/:id)
+description: Memperbarui data barang berdasarkan ID. Mengembalikan 200 jika berhasil atau 404 jika tidak ditemukan.
+url: "{{baseUrl}}/api/items/:id"
+method: PUT
+headers:
+  Content-Type: application/json
+pathVariables:
+  - key: id
+    value: "{{itemId}}"
+    description: ObjectId barang yang akan diperbarui
+body:
+  type: text
+  content: |-
+    {
+      "name": "Beras Premium",
+      "category": "Sembako",
+      "quantity": 15,
+      "unit": "kg"
+    }
+order: 4000

@@ -1,0 +1,15 @@
+$kind: http-request
+name: 6. FIFO Stock Out (POST /api/items/fifo-out)
+description: Mengurangi stok otomatis dari batch dengan entryDate terlama (FIFO). Jika stok total tidak mencukupi, mengembalikan status 400.
+url: "{{baseUrl}}/api/items/fifo-out"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "Beras Premium",
+      "quantity": 5
+    }
+order: 6000

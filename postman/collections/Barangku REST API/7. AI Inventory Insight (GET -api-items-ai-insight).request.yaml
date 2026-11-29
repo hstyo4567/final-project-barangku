@@ -1,0 +1,6 @@
+$kind: http-request
+name: 7. AI Inventory Insight (GET /api/items/ai-insight)
+description: Mengambil semua data barang dan menganalisis prioritas FIFO (barang terlama mengendap) serta stok menipis via Gemini API atau logika otomatis.
+url: "{{baseUrl}}/api/items/ai-insight"
+method: GET
+order: 7000

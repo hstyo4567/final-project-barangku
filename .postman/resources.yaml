@@ -1,0 +1,14 @@
+# Use this workspace to collaborate
+workspace:
+  id: 6ab04a40-f409-4763-86c1-c3452ed10733
+
+localResources:
+  collections:
+    - ../Barangku REST API
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
+cloudResources:
+  collections:
+    ../postman/collections/Barangku REST API: 1db691ca-0632-4765-a06e-422f995a3e38
+    ../Barangku REST API: a7d6d5f4-9b34-4a2b-8f2f-4e8a9a1b2c3d

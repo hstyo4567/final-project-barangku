@@ -1,0 +1,10 @@
+$kind: http-request
+name: 5. Delete Item by ID (DELETE /api/items/:id)
+description: Menghapus data barang berdasarkan ID. Mengembalikan 200 jika berhasil atau 404 jika tidak ditemukan.
+url: "{{baseUrl}}/api/items/:id"
+method: DELETE
+pathVariables:
+  - key: id
+    value: "{{itemId}}"
+    description: ObjectId barang yang akan dihapus
+order: 5000
